@@ -1,0 +1,83 @@
+body 
+{
+    background-image: url('https://cdn.winsightmedia.com/platform/files/public/2021-09/0_hero_distributors5.png?VersionId=1KQL2EgIg5Y55jYNSv4w5YK3rJl3wKca');
+    background-size: cover;
+    background-position-y: center;
+    background-repeat: no-repeat;
+
+}
+
+.login_form {
+    height: 50vh;
+    background: rgb(255, 255, 255);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 1) 23%, rgba(247, 255, 238, 1) 81%, rgba(242, 255, 225, 1) 100%);
+    border-radius: 0 0 50px 0;
+    padding: 50px 50px;
+    box-shadow: 5px 5px 10px #4d4d4d30, -5px -5px 10px #45454530;
+}
+
+.login_form h5 {
+    text-align: center;
+    color: #ff8900;
+    font-size: 40px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.login_form .form-control {
+    background-color: rgba(255, 255, 255, 0) !important;
+    border: 0.5px solid #00885b6e;
+    border-radius: 18px;
+}
+
+.login_email_input label,
+.login_password_input label {
+    color: #ff8900;
+    font-weight: 600;
+}
+
+.login_email_input,
+.login_password_input {
+    margin-bottom: 12px;
+}
+
+.login_button {
+    width: 100%;
+    text-align: center;
+    margin-top: 16px;
+}
+
+.login_button .login_button {
+    width: 100%;
+    border-radius: 26px;
+    font-size: 18px;
+    padding: 6px 26px;
+    background-color: #ff8900;
+    color: #ffffff;
+}
+.login_button .login_button:hover {
+    background-color: #ff8900;
+    color: #ffffff;
+}
+
+.active{
+    display: block !important;
+}
+
+.title{
+    text-align: right;
+    padding-top: 30px;
+    padding-right: 40px;
+}
+.title h4{
+    font-size:60px;
+    opacity: 0.6;
+    color: #ffffff;
+}
+.title h5{
+    font-size:20px;
+    opacity: 0.8;
+    color: #ffffff;
+}
